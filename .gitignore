@@ -1,0 +1,31 @@
+# 🧠 Virtual environment
+venv/
+.env/
+ENV/
+env/
+
+# ⚙️ Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# 🧮 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 💾 Data files (jika besar)
+*.csv
+*.xlsx
+*.ods
+
+# 📁 Sistem & editor
+.DS_Store
+.vscode/
+.idea/
+
+# 🧰 Logs
+*.log
+
+# 🔒 Secrets
+*.env
